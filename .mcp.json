@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "fahali": {
+      "url": "https://mcp.fahaliai.com/mcp/core"
+    },
+    "alpaca": {
+      "command": "uvx",
+      "args": ["alpaca-mcp-server"],
+      "env": {
+        "ALPACA_PAPER_TRADE": "True"
+      }
+    }
+  }
+}
