@@ -1,13 +1,16 @@
 {
   "mcpServers": {
     "fahali": {
+      "type": "http",
       "url": "https://mcp.fahaliai.com/mcp/core"
     },
     "alpaca": {
       "command": "uvx",
       "args": ["alpaca-mcp-server"],
       "env": {
-        "ALPACA_PAPER_TRADE": "True"
+        "ALPACA_API_KEY": "${ALPACA_API_KEY}",
+        "ALPACA_SECRET_KEY": "${ALPACA_SECRET_KEY}",
+        "ALPACA_PAPER_TRADE": "true"
       }
     }
   }
