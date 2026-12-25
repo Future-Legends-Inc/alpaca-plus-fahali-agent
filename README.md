@@ -61,7 +61,7 @@ It lets an assistant such as Claude use Fahali and Alpaca side by side. Nothing 
 ## Good to know
 
 - Expect refusals. When prices fall together, Fahali can refuse most names at once, and a yes with limits is common. It also refuses when many callers ask about the same name within 15 minutes.
-- Fahali emails the owner of an ordinary key about refused orders. A trial key sends none.
+- Fahali emails the owner of an ordinary key about refused orders, at most once a day. In a workspace with a Risk Officer, that person hears about each new refused order instead. A trial key sends none.
 - For a stock or coin Fahali doesn't follow, the answer covers the market as a whole and your limits, not the name itself.
 - A free key allows 100 questions a day. When they are used up, the answer is no.
 - A yes is not a promise that the trade will work. Fahali only reads: it can't place orders or move money, and this is not investment advice.
